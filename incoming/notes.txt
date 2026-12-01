@@ -1,8 +1,12 @@
 Test version: licensing is off, every feature is unlocked.
 
-New in 1.2.0
-- Pictures and photos: open, paste (Ctrl+V) or drop pictures on the label; Logo or Photo (dot pattern) with brightness, contrast and size; double-click to edit again
-- Background photo behind the design for lining up pre-printed labels (never printed)
-- Text styles: save a text look and reuse it
-- Distance hints in mm while dragging, data-source colours, show/lock buttons in the object list
-- Arrow keys move 0.1 mm (Shift 1 mm), rulers highlight the selection, "Ready to print" badge
+New in 1.3.0
+- White-on-black text prints exactly as shown
+- Font picker with search, favourites and preview
+- Properties in sections that open and close; floating zoom/grid/record bar under the label
+- Sunglass Hut and Promo price (-30%) templates
+- Start page: stores with pinned labels, printer switch bar, shared network library
+- Second language per text with a Language 1 / 2 switch
+- Manager approval before printing (Options > Printing)
+- Print report to Excel per store, day, user, label and printer
+- Excel/CSV auto-refresh, QR wizard (Wi-Fi, WhatsApp, contact...), barcode scanner box
