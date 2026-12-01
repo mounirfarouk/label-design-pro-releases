@@ -1,7 +1,9 @@
 Test version: licensing is off, every feature is unlocked.
 
-- Ribbon layout, File drop-down menu, one page per Options section
-- English interface
-- Fix: first-run setup no longer crashes on PCs with a Windows printer
-
-Built from source 5ce1b69.
+New in 1.1.0
+- Template gallery: 8 ready-made labels (shelf price, price tag, jewelry, shipping, GS1 pallet, food expiry, IT asset, wristband)
+- Batch print: tick records and preview each label before printing
+- Auto print: print new Excel/CSV files from a folder, or new rows added to one file
+- Find printers (USB, driver and network) and Printer status with feed, calibrate, pause, resume, cancel
+- Test label button, History panel (Ctrl+Shift+H), label library export/import (zip)
+- Notification-area icon and Dark theme (Options > Appearance)
