@@ -1,9 +1,7 @@
 Test version: licensing is off, every feature is unlocked.
 
-New in 1.1.0
-- Template gallery: 8 ready-made labels (shelf price, price tag, jewelry, shipping, GS1 pallet, food expiry, IT asset, wristband)
-- Batch print: tick records and preview each label before printing
-- Auto print: print new Excel/CSV files from a folder, or new rows added to one file
-- Find printers (USB, driver and network) and Printer status with feed, calibrate, pause, resume, cancel
-- Test label button, History panel (Ctrl+Shift+H), label library export/import (zip)
-- Notification-area icon and Dark theme (Options > Appearance)
+New in 1.1.1
+- 52 more fonts: 9 Arabic (Fustat, Estedad, Sahel, Samim, Shabnam, Parastoo, Tanha, Gandom, Nahid) and 43 Latin (Arial/Times/Courier look-alikes, condensed, serif, script, mono)
+- Duplicate buttons removed (Home, Design tab, Templates panel); File > Close label asks to save
+- Start page shows template pictures; status-bar dot shows the real printer state; Find printers on the printer card
+- Sunglass Hut sample data
