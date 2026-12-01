@@ -1,7 +1,8 @@
 Test version: licensing is off, every feature is unlocked.
 
-New in 1.1.1
-- 52 more fonts: 9 Arabic (Fustat, Estedad, Sahel, Samim, Shabnam, Parastoo, Tanha, Gandom, Nahid) and 43 Latin (Arial/Times/Courier look-alikes, condensed, serif, script, mono)
-- Duplicate buttons removed (Home, Design tab, Templates panel); File > Close label asks to save
-- Start page shows template pictures; status-bar dot shows the real printer state; Find printers on the printer card
-- Sunglass Hut sample data
+New in 1.2.0
+- Pictures and photos: open, paste (Ctrl+V) or drop pictures on the label; Logo or Photo (dot pattern) with brightness, contrast and size; double-click to edit again
+- Background photo behind the design for lining up pre-printed labels (never printed)
+- Text styles: save a text look and reuse it
+- Distance hints in mm while dragging, data-source colours, show/lock buttons in the object list
+- Arrow keys move 0.1 mm (Shift 1 mm), rulers highlight the selection, "Ready to print" badge
